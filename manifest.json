@@ -1,16 +1,16 @@
 {
- "version": "1.5.2",
- "code": 152,
+ "version": "1.5.3",
+ "code": 153,
  "min_apk": 150,
  "notes": [
-  "Đã có anh hùng là ra trận được ngay",
-  "Sửa lỗi 4 anh hùng biến mất khi vào trận"
+  "Sửa lỗi chọn màn bị đơ, bấm là vào chuẩn bị ngay",
+  "Tự sao lưu tiến độ trước mỗi bản cập nhật"
  ],
  "packs": [
   {
-   "file": "capnhat-1.5.2.pck",
-   "size": 64256,
-   "sha256": "c73d61a66d7e010839ff88217e747eed1fb43548180221d18d70ecd77b8a7327"
+   "file": "capnhat-1.5.3.pck",
+   "size": 67808,
+   "sha256": "ee243e78dbd30173943c806fd75c9518065cc4edf18d669ee2f98fd5d9af41f4"
   }
  ]
 }
