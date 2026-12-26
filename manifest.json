@@ -1,17 +1,17 @@
 {
- "version": "1.6.0",
- "code": 160,
+ "version": "1.7.0",
+ "code": 170,
  "min_apk": 150,
  "notes": [
-  "Thêm Tài khoản: đăng ký, đăng nhập bằng tên hoặc email",
-  "Tiến độ tự lưu lên tài khoản, đổi máy vẫn còn đồ",
-  "Mở game không phải đăng nhập lại"
+  "Anh hùng lên cấp: 3 sao tối đa 30, 4 sao 40, 5 sao 50",
+  "Ghép anh hùng để tăng sao",
+  "Mỗi màn 2-4 rương, chắc chắn có trang bị"
  ],
  "packs": [
   {
-   "file": "capnhat-1.6.0.pck",
-   "size": 103296,
-   "sha256": "b22dd6a93d9855157e4843c7f43a3dacc473ea878751f3ff566cc4f80cfca97e"
+   "file": "capnhat-1.7.0.pck",
+   "size": 127296,
+   "sha256": "6298af0886fdaf480ef72dba13817a38b420a010ba4c48595368469c54387c57"
   }
  ]
 }
