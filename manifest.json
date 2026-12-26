@@ -1,18 +1,16 @@
 {
- "version": "2.0.0",
- "code": 200,
+ "version": "2.0.1",
+ "code": 201,
  "min_apk": 150,
  "notes": [
-  "10 chương, mỗi chương 10 màn, màn cuối đấu trùm",
-  "7 trùm mới khổng lồ: Kiếm Sĩ, Rồng Lửa, Hắc Long...",
-  "Độ khó Khó và Ác Mộng, thưởng lớn hơn",
-  "Sửa rương bị lệch trên máy màn hình dài"
+  "Sửa số sao: màn đã qua được tính đủ 3 sao",
+  "Nút độ khó dễ bấm và dễ nhìn hơn"
  ],
  "packs": [
   {
-   "file": "capnhat-2.0.0.pck",
-   "size": 9882784,
-   "sha256": "86db094cb8b6ce5fc138b50c0d16714aac911c326e375fc03aff156ec6a0bd34"
+   "file": "capnhat-2.0.1.pck",
+   "size": 9884832,
+   "sha256": "e67ff80c8a6900d28232bd9af027fbc4b32af9d5c9593912167aed6df923bd67"
   }
  ]
 }
