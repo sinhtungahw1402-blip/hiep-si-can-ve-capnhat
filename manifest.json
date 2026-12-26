@@ -1,0 +1,16 @@
+{
+ "version": "1.5.1",
+ "code": 151,
+ "min_apk": 150,
+ "notes": [
+  "Xem số phiên bản trong Cài đặt",
+  "Chữ xác nhận mua thẻ to, dễ đọc hơn"
+ ],
+ "packs": [
+  {
+   "file": "capnhat-1.5.1.pck",
+   "size": 14144,
+   "sha256": "778ae91b9a4cd9aa0c12bf0d99e1e8734401a0540b7cc29bab95df1ccb547870"
+  }
+ ]
+}
