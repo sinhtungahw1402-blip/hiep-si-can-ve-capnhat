@@ -1,17 +1,16 @@
 {
- "version": "1.7.0",
- "code": 170,
+ "version": "1.7.1",
+ "code": 171,
  "min_apk": 150,
  "notes": [
-  "Anh hùng lên cấp: 3 sao tối đa 30, 4 sao 40, 5 sao 50",
-  "Ghép anh hùng để tăng sao",
-  "Mỗi màn 2-4 rương, chắc chắn có trang bị"
+  "Rương ra anh hùng thì hiện chân dung và tên",
+  "Anh hùng vừa nhận có nhãn MỚI trong Đồng đội"
  ],
  "packs": [
   {
-   "file": "capnhat-1.7.0.pck",
-   "size": 127296,
-   "sha256": "6298af0886fdaf480ef72dba13817a38b420a010ba4c48595368469c54387c57"
+   "file": "capnhat-1.7.1.pck",
+   "size": 128960,
+   "sha256": "4fc93626bf0c6846eb574cc4670384ddfc83ba89c8f333ee6dd16bb48cc8f1e7"
   }
  ]
 }
