@@ -1,16 +1,18 @@
 {
- "version": "2.1.1",
- "code": 211,
+ "version": "2.2.0",
+ "code": 220,
  "min_apk": 150,
  "notes": [
-  "Ghép đồ riêng từng loại: ghép kiếm ra kiếm",
-  "5 Tím cùng loại lên 1 Vàng"
+  "Anh hùng luôn tự đánh, nút ĐỠ to bên phải",
+  "TỰ ĐÁNH dành cho 3 đồng đội",
+  "Nữ anh hùng Hồng Liên, tầm đánh xa gấp rưỡi",
+  "Kho và rương riêng cho từng anh hùng"
  ],
  "packs": [
   {
-   "file": "capnhat-2.1.1.pck",
-   "size": 9902912,
-   "sha256": "410f7062be70462404e16e1e1c600c6002c07d2b622fd6f24b2ffaab2feff3ce"
+   "file": "capnhat-2.2.0.pck",
+   "size": 11881376,
+   "sha256": "fa8e6282edb7f88617516e9fca76baf51a4baaf184dce036a21ce2bf3cb5b172"
   }
  ]
 }
