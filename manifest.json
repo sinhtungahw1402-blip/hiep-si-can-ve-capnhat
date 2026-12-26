@@ -1,16 +1,18 @@
 {
- "version": "1.9.1",
- "code": 191,
+ "version": "2.0.0",
+ "code": 200,
  "min_apk": 150,
  "notes": [
-  "Giao diện phủ kín màn hình dài, nút phải sát mép",
-  "Máy tính bảng: game nằm giữa màn hình"
+  "10 chương, mỗi chương 10 màn, màn cuối đấu trùm",
+  "7 trùm mới khổng lồ: Kiếm Sĩ, Rồng Lửa, Hắc Long...",
+  "Độ khó Khó và Ác Mộng, thưởng lớn hơn",
+  "Sửa rương bị lệch trên máy màn hình dài"
  ],
  "packs": [
   {
-   "file": "capnhat-1.9.1.pck",
-   "size": 247488,
-   "sha256": "95137a23f513f3d2d7da32761213e70053df1cae2c7a3e072908a4dfdb3e6a0e"
+   "file": "capnhat-2.0.0.pck",
+   "size": 9882784,
+   "sha256": "86db094cb8b6ce5fc138b50c0d16714aac911c326e375fc03aff156ec6a0bd34"
   }
  ]
 }
