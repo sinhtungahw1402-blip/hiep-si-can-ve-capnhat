@@ -1,16 +1,17 @@
 {
- "version": "1.7.1",
- "code": 171,
+ "version": "1.8.0",
+ "code": 180,
  "min_apk": 150,
  "notes": [
-  "Rương ra anh hùng thì hiện chân dung và tên",
-  "Anh hùng vừa nhận có nhãn MỚI trong Đồng đội"
+  "Hầm ngục vô tận: Vàng, Vũ khí, Trang phục, Tài nguyên",
+  "Gây đủ sát thương là nhận rương ngay trong trận",
+  "Mỗi hầm 2 lượt mỗi ngày, có lưu kỷ lục"
  ],
  "packs": [
   {
-   "file": "capnhat-1.7.1.pck",
-   "size": 128960,
-   "sha256": "4fc93626bf0c6846eb574cc4670384ddfc83ba89c8f333ee6dd16bb48cc8f1e7"
+   "file": "capnhat-1.8.0.pck",
+   "size": 146720,
+   "sha256": "14ed8f765d3944d9bf946b4f6f7ef18699d61ee5bf7804a4e57a63b631dd1a3e"
   }
  ]
 }
