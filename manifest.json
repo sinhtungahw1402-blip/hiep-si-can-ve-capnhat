@@ -1,17 +1,16 @@
 {
- "version": "1.9.0",
- "code": 190,
+ "version": "1.9.1",
+ "code": 191,
  "min_apk": 150,
  "notes": [
-  "Trùm thế giới: mỗi ngày một trùm, 8 mốc quà",
-  "Bộ trang bị: mặc 2, 3, 5 món cùng bộ để mạnh thêm",
-  "Nút kỹ năng xếp quanh nút ĐÁNH cho dễ bấm"
+  "Giao diện phủ kín màn hình dài, nút phải sát mép",
+  "Máy tính bảng: game nằm giữa màn hình"
  ],
  "packs": [
   {
-   "file": "capnhat-1.9.0.pck",
-   "size": 166784,
-   "sha256": "2bbfb54890e09f1e35f93d5df86378565dd44111adf0b25dfc8ddfd33c6011c6"
+   "file": "capnhat-1.9.1.pck",
+   "size": 247488,
+   "sha256": "95137a23f513f3d2d7da32761213e70053df1cae2c7a3e072908a4dfdb3e6a0e"
   }
  ]
 }
