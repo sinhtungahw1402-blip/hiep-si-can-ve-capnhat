@@ -1,16 +1,17 @@
 {
- "version": "2.0.1",
- "code": 201,
+ "version": "2.0.2",
+ "code": 202,
  "min_apk": 150,
  "notes": [
-  "Sửa số sao: màn đã qua được tính đủ 3 sao",
-  "Nút độ khó dễ bấm và dễ nhìn hơn"
+  "Rương Tím, Vàng, Đỏ cho nhiều vàng và đá hơn rương Xám",
+  "Anh hùng từ rương quý có cấp và sao cao hơn",
+  "Hình phần thưởng trong rương đúng với món nhận được"
  ],
  "packs": [
   {
-   "file": "capnhat-2.0.1.pck",
-   "size": 9884832,
-   "sha256": "e67ff80c8a6900d28232bd9af027fbc4b32af9d5c9593912167aed6df923bd67"
+   "file": "capnhat-2.0.2.pck",
+   "size": 9887040,
+   "sha256": "02a9c118d96fb89a526dd3bda317afc4050110ca008ccc4589d0a891616f0ce7"
   }
  ]
 }
