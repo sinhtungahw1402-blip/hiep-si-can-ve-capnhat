@@ -1,17 +1,16 @@
 {
- "version": "2.1.0",
- "code": 210,
+ "version": "2.1.1",
+ "code": 211,
  "min_apk": 150,
  "notes": [
-  "Ghép đồ trong Kho: 3 Tím lên 1 Vàng, 4 Vàng lên 1 Đỏ",
-  "Đổi 2 Đỏ lấy 1 Đỏ có chỉ số mới",
-  "Đồ đang mặc và đồ đã khóa không bị đem ghép"
+  "Ghép đồ riêng từng loại: ghép kiếm ra kiếm",
+  "5 Tím cùng loại lên 1 Vàng"
  ],
  "packs": [
   {
-   "file": "capnhat-2.1.0.pck",
-   "size": 9902400,
-   "sha256": "032088205fe54317102dc30b5bcd4a9c5b2416a7b2b113153458aa64d5c06640"
+   "file": "capnhat-2.1.1.pck",
+   "size": 9902912,
+   "sha256": "410f7062be70462404e16e1e1c600c6002c07d2b622fd6f24b2ffaab2feff3ce"
   }
  ]
 }
