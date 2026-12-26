@@ -1,16 +1,17 @@
 {
- "version": "1.8.1",
- "code": 181,
+ "version": "1.9.0",
+ "code": 190,
  "min_apk": 150,
  "notes": [
-  "Sửa nút ĐỠ: khiên vừa bay về là đỡ được ngay, nút sáng khi chạm",
-  "Khi bật TỰ ĐÁNH thì không đỡ đòn, tắt đi để tự tay đỡ"
+  "Trùm thế giới: mỗi ngày một trùm, 8 mốc quà",
+  "Bộ trang bị: mặc 2, 3, 5 món cùng bộ để mạnh thêm",
+  "Nút kỹ năng xếp quanh nút ĐÁNH cho dễ bấm"
  ],
  "packs": [
   {
-   "file": "capnhat-1.8.1.pck",
-   "size": 148896,
-   "sha256": "6388ca5a763e0538bc06b37ca0b60a2454d78aac260d1c58b51757f016be317d"
+   "file": "capnhat-1.9.0.pck",
+   "size": 166784,
+   "sha256": "2bbfb54890e09f1e35f93d5df86378565dd44111adf0b25dfc8ddfd33c6011c6"
   }
  ]
 }
