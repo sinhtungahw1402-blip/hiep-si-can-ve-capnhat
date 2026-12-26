@@ -1,17 +1,17 @@
 {
- "version": "2.0.2",
- "code": 202,
+ "version": "2.1.0",
+ "code": 210,
  "min_apk": 150,
  "notes": [
-  "Rương Tím, Vàng, Đỏ cho nhiều vàng và đá hơn rương Xám",
-  "Anh hùng từ rương quý có cấp và sao cao hơn",
-  "Hình phần thưởng trong rương đúng với món nhận được"
+  "Ghép đồ trong Kho: 3 Tím lên 1 Vàng, 4 Vàng lên 1 Đỏ",
+  "Đổi 2 Đỏ lấy 1 Đỏ có chỉ số mới",
+  "Đồ đang mặc và đồ đã khóa không bị đem ghép"
  ],
  "packs": [
   {
-   "file": "capnhat-2.0.2.pck",
-   "size": 9887040,
-   "sha256": "02a9c118d96fb89a526dd3bda317afc4050110ca008ccc4589d0a891616f0ce7"
+   "file": "capnhat-2.1.0.pck",
+   "size": 9902400,
+   "sha256": "032088205fe54317102dc30b5bcd4a9c5b2416a7b2b113153458aa64d5c06640"
   }
  ]
 }
