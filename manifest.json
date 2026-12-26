@@ -1,17 +1,16 @@
 {
- "version": "1.8.0",
- "code": 180,
+ "version": "1.8.1",
+ "code": 181,
  "min_apk": 150,
  "notes": [
-  "Hầm ngục vô tận: Vàng, Vũ khí, Trang phục, Tài nguyên",
-  "Gây đủ sát thương là nhận rương ngay trong trận",
-  "Mỗi hầm 2 lượt mỗi ngày, có lưu kỷ lục"
+  "Sửa nút ĐỠ: khiên vừa bay về là đỡ được ngay, nút sáng khi chạm",
+  "Khi bật TỰ ĐÁNH thì không đỡ đòn, tắt đi để tự tay đỡ"
  ],
  "packs": [
   {
-   "file": "capnhat-1.8.0.pck",
-   "size": 146720,
-   "sha256": "14ed8f765d3944d9bf946b4f6f7ef18699d61ee5bf7804a4e57a63b631dd1a3e"
+   "file": "capnhat-1.8.1.pck",
+   "size": 148896,
+   "sha256": "6388ca5a763e0538bc06b37ca0b60a2454d78aac260d1c58b51757f016be317d"
   }
  ]
 }
