@@ -1,18 +1,18 @@
 {
- "version": "2.2.0",
- "code": 220,
+ "version": "2.3.0",
+ "code": 230,
  "min_apk": 150,
  "notes": [
-  "Anh hùng luôn tự đánh, nút ĐỠ to bên phải",
-  "TỰ ĐÁNH dành cho 3 đồng đội",
-  "Nữ anh hùng Hồng Liên, tầm đánh xa gấp rưỡi",
-  "Kho và rương riêng cho từng anh hùng"
+  "Quay 10 thẻ một lúc bằng 10 vé",
+  "Nhiệm vụ hằng tuần, thêm nhiệm vụ ngày",
+  "56 thành tích, mốc quà, nút nhận hết",
+  "Chợ đen: mua anh hùng, đồ, đá, vé"
  ],
  "packs": [
   {
-   "file": "capnhat-2.2.0.pck",
-   "size": 11881376,
-   "sha256": "fa8e6282edb7f88617516e9fca76baf51a4baaf184dce036a21ce2bf3cb5b172"
+   "file": "capnhat-2.3.0.pck",
+   "size": 11992928,
+   "sha256": "900d2e87fd9999855a24bd6fb85fb2b5c4feb50f61f3fba505d023fa35b03335"
   }
  ]
 }
