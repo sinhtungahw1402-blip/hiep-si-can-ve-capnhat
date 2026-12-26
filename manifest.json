@@ -1,16 +1,16 @@
 {
- "version": "1.5.1",
- "code": 151,
+ "version": "1.5.2",
+ "code": 152,
  "min_apk": 150,
  "notes": [
-  "Xem số phiên bản trong Cài đặt",
-  "Chữ xác nhận mua thẻ to, dễ đọc hơn"
+  "Đã có anh hùng là ra trận được ngay",
+  "Sửa lỗi 4 anh hùng biến mất khi vào trận"
  ],
  "packs": [
   {
-   "file": "capnhat-1.5.1.pck",
-   "size": 14144,
-   "sha256": "778ae91b9a4cd9aa0c12bf0d99e1e8734401a0540b7cc29bab95df1ccb547870"
+   "file": "capnhat-1.5.2.pck",
+   "size": 64256,
+   "sha256": "c73d61a66d7e010839ff88217e747eed1fb43548180221d18d70ecd77b8a7327"
   }
  ]
 }
