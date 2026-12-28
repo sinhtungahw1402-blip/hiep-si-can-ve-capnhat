@@ -1,17 +1,17 @@
 {
- "version": "2.7.0",
- "code": 270,
+ "version": "2.8.0",
+ "code": 280,
  "min_apk": 150,
  "notes": [
-  "Anh hùng lên 6 đến 10 sao, có Tinh Thạch và Hồn",
-  "Hồng Liên mới: tóc hồng, thêm áo choàng",
-  "Cả đội chạy cùng nhịp với hiệp sĩ"
+  "15 anh hùng 5 sao có dáng riêng ở 6 đến 8 sao",
+  "Game nhẹ hơn nhiều, mở nhanh hơn",
+  "Sửa hình anh hùng bị xén, có dáng đứng"
  ],
  "packs": [
   {
-   "file": "capnhat-2.7.0.pck",
-   "size": 27703104,
-   "sha256": "7337bab63f1b4bc5333bcc22b986620cdee794b0a572820139cd031488e942f2"
+   "file": "capnhat-2.8.0.pck",
+   "size": 39607360,
+   "sha256": "7346207ec1db1fac45c2cf00936c4b1a1f0f2406f9af59d616cca9e8815380f2"
   }
  ]
 }
