@@ -1,17 +1,17 @@
 {
- "version": "2.6.0",
- "code": 260,
+ "version": "2.7.0",
+ "code": 270,
  "min_apk": 150,
  "notes": [
-  "Ghép nhanh hàng loạt anh hùng 3 sao lên 4 sao",
-  "Anh hùng trọng điểm được nâng sao trước",
-  "Luôn hỏi trước khi dùng trọng điểm để ghép"
+  "Anh hùng lên 6 đến 10 sao, có Tinh Thạch và Hồn",
+  "Hồng Liên mới: tóc hồng, thêm áo choàng",
+  "Cả đội chạy cùng nhịp với hiệp sĩ"
  ],
  "packs": [
   {
-   "file": "capnhat-2.6.0.pck",
-   "size": 12026848,
-   "sha256": "e962b7806483811772c0307b1053f6ae17399ec62cc4d0d5604214d82dc614f9"
+   "file": "capnhat-2.7.0.pck",
+   "size": 27703104,
+   "sha256": "7337bab63f1b4bc5333bcc22b986620cdee794b0a572820139cd031488e942f2"
   }
  ]
 }
