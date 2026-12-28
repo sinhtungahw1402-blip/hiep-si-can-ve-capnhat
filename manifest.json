@@ -1,18 +1,17 @@
 {
- "version": "2.4.0",
- "code": 240,
+ "version": "2.5.0",
+ "code": 250,
  "min_apk": 150,
  "notes": [
-  "Rương luôn ra đúng quà, không còn đổi 500 vàng",
-  "Mua thêm chỗ cho túi đồ, tối đa 200",
-  "Túi đầy: chọn mua chỗ hoặc đổi ra vàng",
-  "Màn vào game phủ kín màn hình dài"
+  "Lính mỗi màn gấp đôi, thời gian dài hơn",
+  "Lính mạnh dần, màn sau đánh đau hơn màn trước",
+  "Khiên ném chéo lên trời, chỉ trúng quái bay"
  ],
  "packs": [
   {
-   "file": "capnhat-2.4.0.pck",
-   "size": 12007616,
-   "sha256": "a43fa921d8a498e49d61ece05d75227e796db69bcce91fa584a9314b2fb41448"
+   "file": "capnhat-2.5.0.pck",
+   "size": 12014080,
+   "sha256": "7a1023b91d334179f6bac0eb58a9604a04f45014a79d1a5cf203fca29be1261b"
   }
  ]
 }
