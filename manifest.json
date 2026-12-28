@@ -1,17 +1,17 @@
 {
- "version": "2.5.0",
- "code": 250,
+ "version": "2.6.0",
+ "code": 260,
  "min_apk": 150,
  "notes": [
-  "Lính mỗi màn gấp đôi, thời gian dài hơn",
-  "Lính mạnh dần, màn sau đánh đau hơn màn trước",
-  "Khiên ném chéo lên trời, chỉ trúng quái bay"
+  "Ghép nhanh hàng loạt anh hùng 3 sao lên 4 sao",
+  "Anh hùng trọng điểm được nâng sao trước",
+  "Luôn hỏi trước khi dùng trọng điểm để ghép"
  ],
  "packs": [
   {
-   "file": "capnhat-2.5.0.pck",
-   "size": 12014080,
-   "sha256": "7a1023b91d334179f6bac0eb58a9604a04f45014a79d1a5cf203fca29be1261b"
+   "file": "capnhat-2.6.0.pck",
+   "size": 12026848,
+   "sha256": "e962b7806483811772c0307b1053f6ae17399ec62cc4d0d5604214d82dc614f9"
   }
  ]
 }
